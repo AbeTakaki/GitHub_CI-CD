@@ -4,7 +4,7 @@ jobs:
   comment:
     runs-on: ubuntu-latest
     permissions:
-      pull-request: write # pr の書き込みを許可
+      pull-requests: write # pr の書き込みを許可
       contents: read # ソースコードの読み込みを許可
     steps:
       - uses: actions/checkout@v4
